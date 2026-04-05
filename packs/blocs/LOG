@@ -1,0 +1,23 @@
+2026/04/05-17:09:27.967182 7f697dcbf6c0 Recovering log #27
+2026/04/05-17:09:27.967806 7f697dcbf6c0 Level-0 table #29: started
+2026/04/05-17:09:27.975389 7f697dcbf6c0 Level-0 table #29: 82713 bytes OK
+2026/04/05-17:09:27.984462 7f697dcbf6c0 Delete type=0 #27
+2026/04/05-17:09:27.984671 7f697dcbf6c0 Delete type=3 #26
+2026/04/05-17:20:02.729247 7f696f7d96c0 Level-0 table #32: started
+2026/04/05-17:20:02.729297 7f696f7d96c0 Level-0 table #32: 0 bytes OK
+2026/04/05-17:20:02.733820 7f696f7d96c0 Delete type=0 #30
+2026/04/05-17:20:02.747937 7f696f7d96c0 Manual compaction at level-0 from '!folders!GCM1H8FgfSTL6KuK' @ 72057594037927935 : 1 .. '!journal.pages!vmR4rQsse8n5pVPN.EIDe61fWFgzGBNQS' @ 0 : 0; will stop at '!journal.pages!vmR4rQsse8n5pVPN.EIDe61fWFgzGBNQS' @ 226 : 1
+2026/04/05-17:20:02.747959 7f696f7d96c0 Compacting 1@0 + 0@1 files
+2026/04/05-17:20:02.751652 7f696f7d96c0 Generated table #33@0: 41 keys, 25954 bytes
+2026/04/05-17:20:02.751689 7f696f7d96c0 Compacted 1@0 + 0@1 files => 25954 bytes
+2026/04/05-17:20:02.756187 7f696f7d96c0 compacted to: files[ 0 1 1 0 0 0 0 ]
+2026/04/05-17:20:02.756280 7f696f7d96c0 Delete type=2 #29
+2026/04/05-17:20:02.756468 7f696f7d96c0 Manual compaction at level-0 from '!journal.pages!vmR4rQsse8n5pVPN.EIDe61fWFgzGBNQS' @ 226 : 1 .. '!journal.pages!vmR4rQsse8n5pVPN.EIDe61fWFgzGBNQS' @ 0 : 0; will stop at (end)
+2026/04/05-17:20:02.756558 7f696f7d96c0 Manual compaction at level-1 from '!folders!GCM1H8FgfSTL6KuK' @ 72057594037927935 : 1 .. '!journal.pages!vmR4rQsse8n5pVPN.EIDe61fWFgzGBNQS' @ 0 : 0; will stop at '!journal.pages!vmR4rQsse8n5pVPN.EIDe61fWFgzGBNQS' @ 226 : 1
+2026/04/05-17:20:02.756567 7f696f7d96c0 Compacting 1@1 + 1@2 files
+2026/04/05-17:20:02.760126 7f696f7d96c0 Generated table #34@1: 40 keys, 26128 bytes
+2026/04/05-17:20:02.760161 7f696f7d96c0 Compacted 1@1 + 1@2 files => 26128 bytes
+2026/04/05-17:20:02.764430 7f696f7d96c0 compacted to: files[ 0 0 1 0 0 0 0 ]
+2026/04/05-17:20:02.764583 7f696f7d96c0 Delete type=2 #21
+2026/04/05-17:20:02.764773 7f696f7d96c0 Delete type=2 #33
+2026/04/05-17:20:02.778891 7f696f7d96c0 Manual compaction at level-1 from '!journal.pages!vmR4rQsse8n5pVPN.EIDe61fWFgzGBNQS' @ 226 : 1 .. '!journal.pages!vmR4rQsse8n5pVPN.EIDe61fWFgzGBNQS' @ 0 : 0; will stop at (end)

@@ -1,0 +1,5 @@
+2026/04/05-12:11:36.368552 7f697dcbf6c0 Recovering log #25
+2026/04/05-12:11:36.374852 7f697dcbf6c0 Delete type=0 #25
+2026/04/05-12:11:36.374882 7f697dcbf6c0 Delete type=3 #24
+2026/04/05-17:08:07.285615 7f696f7d96c0 Manual compaction at level-0 from '!folders!GCM1H8FgfSTL6KuK' @ 72057594037927935 : 1 .. '!journal.pages!vmR4rQsse8n5pVPN.EIDe61fWFgzGBNQS' @ 0 : 0; will stop at (end)
+2026/04/05-17:08:07.285664 7f696f7d96c0 Manual compaction at level-1 from '!folders!GCM1H8FgfSTL6KuK' @ 72057594037927935 : 1 .. '!journal.pages!vmR4rQsse8n5pVPN.EIDe61fWFgzGBNQS' @ 0 : 0; will stop at (end)

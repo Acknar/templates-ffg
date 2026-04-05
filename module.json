@@ -1,0 +1,51 @@
+{
+  "id": "templates-ffg",
+  "title": "Templates FFG",
+  "version": "1.0.0",
+  "compatibility": {
+    "minimum": "13",
+    "verified": "13",
+    "styles": [
+    "styles/templates-ffg.css"
+  ],
+  },
+  "authors": [
+    {
+      "name": "Tom",
+      "discord": "tom3086",
+      "flags": {}
+    }
+  ],
+  "styles": [
+        "styles/templates-ffg.css"
+  ],
+  "url": "https://github.com/Acknar/blocs-de-caracteristiques",
+  "manifest": "https://github.com/Acknar/blocs-de-caracteristiques/releases/latest/download/module.json",
+  "download": "https://github.com/Acknar/blocs-de-caracteristiques/releases/latest/download/blocs-de-caracteristiques.zip",
+  "flags": {
+    "canUpload": true
+  },
+  "packs": [
+    {
+      "name": "blocs",
+      "label": "blocs-de-caracteristiques",
+      "path": "packs/blocs",
+      "type": "JournalEntry",
+      "system": "starwarsffg",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    }
+  ],
+  "relationships": {
+    "requires": [
+      {
+        "id": "obsidian-bridge",
+        "type": "module",
+        "compatibility": {}
+      }
+    ]
+  },
+  "description": "Un module compatible entre FoundryVTT et Obsidian pour avoir des templates et statblocs modifiables dans les journaux de foundry"
+}
